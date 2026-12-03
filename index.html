@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="استبيان لتقييم مستوى زياد في اللغة الإنجليزية">
+  <title>تقييم مستوى زياد في الإنجليزي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="container">
+    <header class="hero">
+      <div class="icon">📚</div>
+      <h1>تقييم مستوى زياد في اللغة الإنجليزية</h1>
+      <p>
+        نرجو الإجابة عن الأسئلة التالية لمساعدتنا في معرفة مستوى زياد
+        وتحديد خطة تأسيس مناسبة له.
+      </p>
+      <div class="info">⏱️ يستغرق تعبئة الاستبيان حوالي 5 دقائق</div>
+    </header>
+
+    <form id="assessmentForm">
+
+      <section class="form-section">
+        <h2>1. معلومات عامة</h2>
+
+        <div class="field">
+          <label>اسم ولي الأمر</label>
+          <input type="text" name="اسم ولي الأمر" placeholder="اكتب اسمك" required>
+        </div>
+
+        <div class="field">
+          <label>اسم الطالب</label>
+          <input type="text" name="اسم الطالب" value="زياد" required>
+        </div>
+
+        <div class="field">
+          <label>الصف الدراسي</label>
+          <select name="الصف الدراسي">
+            <option value="السادس">السادس</option>
+            <option value="الخامس">الخامس</option>
+            <option value="الرابع">الرابع</option>
+            <option value="غير ذلك">غير ذلك</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label>كيف تقيّمين مستواه العام في الإنجليزي؟</label>
+          <div class="options">
+            <label><input type="radio" name="المستوى العام" value="ضعيف جداً" required> ضعيف جداً</label>
+            <label><input type="radio" name="المستوى العام" value="ضعيف"> ضعيف</label>
+            <label><input type="radio" name="المستوى العام" value="متوسط"> متوسط</label>
+            <label><input type="radio" name="المستوى العام" value="جيد"> جيد</label>
+            <label><input type="radio" name="المستوى العام" value="ممتاز"> ممتاز</label>
+            <label><input type="radio" name="المستوى العام" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>2. الحروف والقراءة</h2>
+
+        <div class="field">
+          <label>هل يعرف الحروف الإنجليزية A-Z؟</label>
+          <div class="options">
+            <label><input type="radio" name="معرفة الحروف" value="جميع الحروف"> جميع الحروف</label>
+            <label><input type="radio" name="معرفة الحروف" value="بعض الحروف"> بعضها</label>
+            <label><input type="radio" name="معرفة الحروف" value="لا يعرفها"> لا يعرفها</label>
+            <label><input type="radio" name="معرفة الحروف" value="غير متأكدة"> غير متأكدة</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يميز بين الحروف الكبيرة والصغيرة؟ مثل A و a</label>
+          <div class="options">
+            <label><input type="radio" name="الحروف الكبيرة والصغيرة" value="نعم"> نعم</label>
+            <label><input type="radio" name="الحروف الكبيرة والصغيرة" value="بعضها"> بعضها</label>
+            <label><input type="radio" name="الحروف الكبيرة والصغيرة" value="لا"> لا</label>
+            <label><input type="radio" name="الحروف الكبيرة والصغيرة" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يستطيع قراءة كلمات إنجليزية بسيطة مثل cat و book؟</label>
+          <div class="options">
+            <label><input type="radio" name="قراءة الكلمات" value="نعم بسهولة"> نعم بسهولة</label>
+            <label><input type="radio" name="قراءة الكلمات" value="بصعوبة"> بصعوبة</label>
+            <label><input type="radio" name="قراءة الكلمات" value="لا يستطيع"> لا يستطيع</label>
+            <label><input type="radio" name="قراءة الكلمات" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يستطيع قراءة جملة إنجليزية قصيرة؟</label>
+          <div class="options">
+            <label><input type="radio" name="قراءة الجمل" value="نعم ويفهمها"> نعم ويفهمها</label>
+            <label><input type="radio" name="قراءة الجمل" value="يقرأ دون فهم"> يقرأ دون فهم</label>
+            <label><input type="radio" name="قراءة الجمل" value="بصعوبة شديدة"> بصعوبة شديدة</label>
+            <label><input type="radio" name="قراءة الجمل" value="لا يستطيع"> لا يستطيع</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>3. الكتابة والإملاء</h2>
+
+        <div class="field">
+          <label>هل يستطيع كتابة الحروف الإنجليزية؟</label>
+          <div class="options">
+            <label><input type="radio" name="كتابة الحروف" value="نعم جميعها"> نعم جميعها</label>
+            <label><input type="radio" name="كتابة الحروف" value="بعضها"> بعضها</label>
+            <label><input type="radio" name="كتابة الحروف" value="لا"> لا</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يستطيع كتابة اسمه باللغة الإنجليزية؟</label>
+          <div class="options">
+            <label><input type="radio" name="كتابة الاسم" value="نعم"> نعم</label>
+            <label><input type="radio" name="كتابة الاسم" value="بمساعدة"> بمساعدة</label>
+            <label><input type="radio" name="كتابة الاسم" value="لا"> لا</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يستطيع نسخ جملة إنجليزية من الكتاب؟</label>
+          <div class="options">
+            <label><input type="radio" name="نسخ الجمل" value="نعم"> نعم</label>
+            <label><input type="radio" name="نسخ الجمل" value="مع أخطاء"> مع أخطاء</label>
+            <label><input type="radio" name="نسخ الجمل" value="لا"> لا</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يستطيع كتابة كلمات يسمعها باللغة الإنجليزية؟</label>
+          <div class="options">
+            <label><input type="radio" name="الإملاء" value="نعم"> نعم</label>
+            <label><input type="radio" name="الإملاء" value="بعض الكلمات"> بعض الكلمات</label>
+            <label><input type="radio" name="الإملاء" value="لا"> لا</label>
+            <label><input type="radio" name="الإملاء" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>4. الكلمات والفهم</h2>
+
+        <div class="field">
+          <label>ما الكلمات التي يعرفها تقريباً؟</label>
+          <div class="options">
+            <label><input type="checkbox" name="المفردات" value="الألوان"> الألوان</label>
+            <label><input type="checkbox" name="المفردات" value="الأرقام"> الأرقام</label>
+            <label><input type="checkbox" name="المفردات" value="أيام الأسبوع"> أيام الأسبوع</label>
+            <label><input type="checkbox" name="المفردات" value="أفراد العائلة"> أفراد العائلة</label>
+            <label><input type="checkbox" name="المفردات" value="الحيوانات"> الحيوانات</label>
+            <label><input type="checkbox" name="المفردات" value="أسماء الطعام"> أسماء الطعام</label>
+            <label><input type="checkbox" name="المفردات" value="أجزاء الجسم"> أجزاء الجسم</label>
+            <label><input type="checkbox" name="المفردات" value="لا يعرف الكثير من الكلمات"> لا يعرف الكثير من الكلمات</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يفهم التعليمات البسيطة مثل Open the book و Stand up؟</label>
+          <div class="options">
+            <label><input type="radio" name="فهم التعليمات" value="نعم"> نعم</label>
+            <label><input type="radio" name="فهم التعليمات" value="بعضها"> بعضها</label>
+            <label><input type="radio" name="فهم التعليمات" value="لا"> لا</label>
+            <label><input type="radio" name="فهم التعليمات" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>5. القواعد والمحادثة</h2>
+
+        <div class="field">
+          <label>هل يستطيع تكوين جملة بسيطة مثل I am a student؟</label>
+          <div class="options">
+            <label><input type="radio" name="تكوين الجمل" value="نعم"> نعم</label>
+            <label><input type="radio" name="تكوين الجمل" value="بمساعدة"> بمساعدة</label>
+            <label><input type="radio" name="تكوين الجمل" value="لا"> لا</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يعرف استخدام am / is / are؟</label>
+          <div class="options">
+            <label><input type="radio" name="am is are" value="نعم"> نعم</label>
+            <label><input type="radio" name="am is are" value="بعضها"> بعضها</label>
+            <label><input type="radio" name="am is are" value="لا"> لا</label>
+            <label><input type="radio" name="am is are" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل يستطيع التعريف عن نفسه بالإنجليزية؟</label>
+          <div class="options">
+            <label><input type="radio" name="التعريف بالنفس" value="نعم"> نعم</label>
+            <label><input type="radio" name="التعريف بالنفس" value="بشكل محدود"> بشكل محدود</label>
+            <label><input type="radio" name="التعريف بالنفس" value="لا"> لا</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>6. أسلوب التعلم والهدف</h2>
+
+        <div class="field">
+          <label>ما الطريقة التي يفضلها زياد في التعلم؟</label>
+          <div class="options">
+            <label><input type="checkbox" name="أسلوب التعلم" value="الصور والألوان"> الصور والألوان</label>
+            <label><input type="checkbox" name="أسلوب التعلم" value="الألعاب والأنشطة"> الألعاب والأنشطة</label>
+            <label><input type="checkbox" name="أسلوب التعلم" value="الكتابة والتدريبات"> الكتابة والتدريبات</label>
+            <label><input type="checkbox" name="أسلوب التعلم" value="الفيديوهات والصوت"> الفيديوهات والصوت</label>
+            <label><input type="checkbox" name="أسلوب التعلم" value="الشرح المباشر"> الشرح المباشر</label>
+            <label><input type="checkbox" name="أسلوب التعلم" value="لا أعرف"> لا أعرف</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>ما الهدف الأهم من الدروس؟</label>
+          <div class="options">
+            <label><input type="checkbox" name="الهدف" value="تقوية أساسيات اللغة"> تقوية أساسيات اللغة</label>
+            <label><input type="checkbox" name="الهدف" value="تحسين القراءة والكتابة"> تحسين القراءة والكتابة</label>
+            <label><input type="checkbox" name="الهدف" value="تحسين المحادثة والفهم"> تحسين المحادثة والفهم</label>
+            <label><input type="checkbox" name="الهدف" value="مساعدته في المدرسة"> مساعدته في المدرسة</label>
+            <label><input type="checkbox" name="الهدف" value="جميع ما سبق"> جميع ما سبق</label>
+          </div>
+        </div>
+
+        <div class="field">
+          <label>هل توجد ملاحظات أخرى عن مستوى زياد أو الصعوبات التي يواجهها؟</label>
+          <textarea name="ملاحظات إضافية" rows="4" placeholder="اكتبي أي معلومات ممكن تساعدنا..."></textarea>
+        </div>
+
+        <div class="field">
+          <label>هل يوجد كتاب مدرسي أو منهج نحتاج إلى مراعاته؟</label>
+          <textarea name="المنهج المدرسي" rows="3" placeholder="اكتبي اسم الكتاب أو أي تفاصيل تعرفينها..."></textarea>
+        </div>
+      </section>
+
+      <div class="submit-area">
+        <button type="submit" id="submitBtn">إرسال الإجابات</button>
+        <p id="status" role="status"></p>
+        <small>شكراً لوقتكم وتعاونكم ❤️</small>
+      </div>
+
+    </form>
+
+    <footer>تم إعداد هذا الاستبيان بهدف تحديد خطة تعليمية مناسبة لزياد.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
