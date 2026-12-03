@@ -54,14 +54,17 @@ form.addEventListener("submit", async function (event) {
     form.reset();
     window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
 
+  
   } catch (error) {
-    console.error(error);
-    statusMessage.textContent =
-      "حدث خطأ أثناء الإرسال. تأكد من اتصال الإنترنت وحاول مرة أخرى.";
+    console.error("FormSubmit Error:", error);
+
+    statusMessage.textContent = "تفاصيل الخطأ: " + error.message;
     statusMessage.className = "error";
 
   } finally {
     submitBtn.disabled = false;
     submitBtn.textContent = "إرسال الإجابات";
   }
+});
+
 });
