@@ -1,6 +1,3 @@
-
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/moh5408415@gmail.com";
-
 const form = document.getElementById("assessmentForm");
 const submitBtn = document.getElementById("submitBtn");
 const statusMessage = document.getElementById("status");
@@ -16,8 +13,6 @@ form.addEventListener("submit", async function (event) {
   statusMessage.className = "";
 
   const formData = new FormData(form);
-
-  // تحويل الإجابات المتعددة إلى نص واحد واضح
   const data = {};
 
   for (const [key, value] of formData.entries()) {
@@ -29,11 +24,9 @@ form.addEventListener("submit", async function (event) {
   }
 
   data._subject = "إجابات استبيان تقييم مستوى زياد";
-  data._template = "table";
-  data._captcha = "false";
 
   try {
-    const response = await fetch(FORM_ENDPOINT, {
+    const response = await fetch(form.action, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -44,8 +37,11 @@ form.addEventListener("submit", async function (event) {
 
     const result = await response.json();
 
-    if (!response.ok || result.success === "false" || result.success === false) {
-      throw new Error(result.message || "تعذر إرسال الإجابات");
+    if (!response.ok) {
+      const errorMsg = result.errors
+        ? result.errors.map((err) => err.message).join("، ")
+        : "تعذر إرسال الإجابات";
+      throw new Error(errorMsg);
     }
 
     statusMessage.textContent = "تم إرسال الإجابات بنجاح، شكراً لكم ❤️";
@@ -53,18 +49,12 @@ form.addEventListener("submit", async function (event) {
 
     form.reset();
     window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
-
-  
   } catch (error) {
-    console.error("FormSubmit Error:", error);
-
-    statusMessage.textContent = "تفاصيل الخطأ: " + error.message;
+    console.error("Formspree Error:", error);
+    statusMessage.textContent = "تعذر الإرسال: " + error.message;
     statusMessage.className = "error";
-
   } finally {
     submitBtn.disabled = false;
     submitBtn.textContent = "إرسال الإجابات";
   }
-});
-
 });
